@@ -138,6 +138,10 @@ Keep Checking the following list as I try to update it frequently.
 
 List of Companies Hiring Directly from India with Visa Sponsorship and Relocation bonus
 
+### Worldwide
+
+- [CareerBoom](https://careerboom.ai) - AI job search platform with resume and cover letter builders, job matching, and auto-apply.
+
 ### London, UK:
 - Google: [Google Careers](https://careers.google.com/)
 - Amazon: [Amazon Jobs](https://www.amazon.jobs/)
